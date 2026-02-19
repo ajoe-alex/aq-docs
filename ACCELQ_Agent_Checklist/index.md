@@ -1,3 +1,8 @@
+> [!WARNING]  
+> 🚨 FOR INTERNAL USE ONLY  
+> This document contains internal information intended strictly for authorized team members. Do not share externally.
+
+
 # ACCELQ Agent Execution Checklist and Detection Guide
 
 ## URL Whitelisting Requirements
